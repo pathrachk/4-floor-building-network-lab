@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="lab01" version="1" scripttimeout="300" lock="0">
+  <topology>
+    <nodes>
+      <node id="1" name="Mikrotik0" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="28508804-1c63-447c-88e0-c6f43370cfd6" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="243" top="1149">
+        <interface id="0" name="eth1" type="ethernet" network_id="1"/>
+        <interface id="3" name="eth4" type="ethernet" network_id="10"/>
+        <interface id="4" name="eth5" type="ethernet" network_id="11"/>
+        <interface id="5" name="eth6" type="ethernet" network_id="49"/>
+        <interface id="7" name="eth8" type="ethernet" network_id="18"/>
+        <interface id="8" name="eth9" type="ethernet" network_id="31"/>
+        <interface id="9" name="eth10" type="ethernet" network_id="44"/>
+        <interface id="23" name="eth24" type="ethernet" network_id="2"/>
+      </node>
+      <node id="3" name="Mikrotik1-1" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="7e6952cd-22e4-41f1-befb-9ed435c1635a" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="558" top="1197">
+        <interface id="0" name="eth1" type="ethernet" network_id="2"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="4"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="5"/>
+        <interface id="3" name="eth4" type="ethernet" network_id="6"/>
+        <interface id="4" name="eth5" type="ethernet" network_id="7"/>
+      </node>
+      <node id="2" name="VPC1-2" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="750" top="951">
+        <interface id="0" name="eth0" type="ethernet" network_id="9"/>
+      </node>
+      <node id="4" name="Mikrotik1-21" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="470ea8f9-32aa-4b73-822e-8dd8dfebeb29" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="645" top="1068">
+        <interface id="0" name="eth1" type="ethernet" network_id="4"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="8"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="9"/>
+      </node>
+      <node id="5" name="Mikrotik1-23" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="6b02729c-fae0-4fb4-bd0b-ff5055aac1be" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="960" top="1065">
+        <interface id="0" name="eth1" type="ethernet" network_id="5"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="12"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="13"/>
+      </node>
+      <node id="6" name="Mikrotik1-24" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="80c136f6-9950-4f14-8940-3bddf93f6da5" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1293" top="1068">
+        <interface id="0" name="eth1" type="ethernet" network_id="6"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="14"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="15"/>
+      </node>
+      <node id="7" name="Mikrotik1-25" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="b1b9d910-82c2-433a-bbb5-ebc4369775f6" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1617" top="1068">
+        <interface id="0" name="eth1" type="ethernet" network_id="7"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="16"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="17"/>
+      </node>
+      <node id="8" name="VPC" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="81" top="1119">
+        <interface id="0" name="eth0" type="ethernet" network_id="10"/>
+      </node>
+      <node id="9" name="VPC1-1" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="600" top="951">
+        <interface id="0" name="eth0" type="ethernet" network_id="8"/>
+      </node>
+      <node id="10" name="VPC" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="102" top="1233">
+        <interface id="0" name="eth0" type="ethernet" network_id="11"/>
+      </node>
+      <node id="11" name="VPC" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="147" top="1311">
+        <interface id="0" name="eth0" type="ethernet" network_id="49"/>
+      </node>
+      <node id="12" name="VPC1-3" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="915" top="957">
+        <interface id="0" name="eth0" type="ethernet" network_id="12"/>
+      </node>
+      <node id="13" name="VPC1-4" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1044" top="957">
+        <interface id="0" name="eth0" type="ethernet" network_id="13"/>
+      </node>
+      <node id="14" name="VPC1-5" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1257" top="963">
+        <interface id="0" name="eth0" type="ethernet" network_id="14"/>
+      </node>
+      <node id="15" name="VPC1-6" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1374" top="957">
+        <interface id="0" name="eth0" type="ethernet" network_id="15"/>
+      </node>
+      <node id="16" name="VPC1-7" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1566" top="963">
+        <interface id="0" name="eth0" type="ethernet" network_id="16"/>
+      </node>
+      <node id="17" name="VPC1-8" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1701" top="960">
+        <interface id="0" name="eth0" type="ethernet" network_id="17"/>
+      </node>
+      <node id="18" name="Mikrotik2-1" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="6b51d6f2-7295-4fe5-bebb-32f5ef7f474b" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="555" top="834">
+        <interface id="0" name="eth1" type="ethernet" network_id="18"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="19"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="20"/>
+        <interface id="3" name="eth4" type="ethernet" network_id="21"/>
+        <interface id="4" name="eth5" type="ethernet" network_id="22"/>
+      </node>
+      <node id="19" name="Mikrotik2-26" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="27368c79-0d70-4dda-bb72-77843d49f984" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="699" top="741">
+        <interface id="0" name="eth1" type="ethernet" network_id="19"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="23"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="24"/>
+      </node>
+      <node id="20" name="Mikrotik2-27" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="e7ce164c-b85a-4f8f-884e-640ef2921bc8" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="978" top="741">
+        <interface id="0" name="eth1" type="ethernet" network_id="20"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="25"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="26"/>
+      </node>
+      <node id="21" name="Mikrotik2-28" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="23b3b306-ce1f-4142-89e6-4b6749985136" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1287" top="741">
+        <interface id="0" name="eth1" type="ethernet" network_id="21"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="27"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="28"/>
+      </node>
+      <node id="22" name="Mikrotik2-29" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="87e718f4-fa47-482b-97be-eca29893a5c1" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1632" top="744">
+        <interface id="0" name="eth1" type="ethernet" network_id="22"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="29"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="30"/>
+      </node>
+      <node id="23" name="VPC2-9" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="663" top="624">
+        <interface id="0" name="eth0" type="ethernet" network_id="23"/>
+      </node>
+      <node id="24" name="VPC2-10" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="792" top="633">
+        <interface id="0" name="eth0" type="ethernet" network_id="24"/>
+      </node>
+      <node id="25" name="VPC2-11" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="945" top="633">
+        <interface id="0" name="eth0" type="ethernet" network_id="25"/>
+      </node>
+      <node id="26" name="VPC2-12" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1050" top="633">
+        <interface id="0" name="eth0" type="ethernet" network_id="26"/>
+      </node>
+      <node id="27" name="VPC2-13" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1242" top="636">
+        <interface id="0" name="eth0" type="ethernet" network_id="27"/>
+      </node>
+      <node id="28" name="VPC2-14" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1368" top="636">
+        <interface id="0" name="eth0" type="ethernet" network_id="28"/>
+      </node>
+      <node id="29" name="VPC2-15" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1578" top="636">
+        <interface id="0" name="eth0" type="ethernet" network_id="29"/>
+      </node>
+      <node id="30" name="VPC2-16" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1698" top="636">
+        <interface id="0" name="eth0" type="ethernet" network_id="30"/>
+      </node>
+      <node id="31" name="Mikrotik3-1" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="f923de75-cee6-4578-b415-bd2d7abcb94e" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="558" top="519">
+        <interface id="0" name="eth1" type="ethernet" network_id="31"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="32"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="33"/>
+        <interface id="3" name="eth4" type="ethernet" network_id="34"/>
+        <interface id="4" name="eth5" type="ethernet" network_id="35"/>
+      </node>
+      <node id="32" name="Mikrotik3-30" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="ab0f89c2-ceac-48d1-b541-cc2e6698c71f" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="687" top="417">
+        <interface id="0" name="eth1" type="ethernet" network_id="32"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="36"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="37"/>
+      </node>
+      <node id="33" name="Mikrotik3-31" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="d7ad731e-7c14-4a8f-8fe5-f12d28d362cc" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="954" top="420">
+        <interface id="0" name="eth1" type="ethernet" network_id="33"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="38"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="39"/>
+      </node>
+      <node id="34" name="Mikrotik3-32" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="29d16bd9-5da3-4e19-aeb5-694f03686a56" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1281" top="414">
+        <interface id="0" name="eth1" type="ethernet" network_id="34"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="40"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="41"/>
+      </node>
+      <node id="35" name="Mikrotik3-34" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="2ff5e0f4-8a48-4166-82e1-653ca0289926" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1647" top="423">
+        <interface id="0" name="eth1" type="ethernet" network_id="35"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="42"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="43"/>
+      </node>
+      <node id="36" name="VPC3-17" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="618" top="336">
+        <interface id="0" name="eth0" type="ethernet" network_id="36"/>
+      </node>
+      <node id="37" name="VPC3-18" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="768" top="333">
+        <interface id="0" name="eth0" type="ethernet" network_id="37"/>
+      </node>
+      <node id="38" name="VPC3-19" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="903" top="336">
+        <interface id="0" name="eth0" type="ethernet" network_id="38"/>
+      </node>
+      <node id="39" name="VPC3-20" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1053" top="333">
+        <interface id="0" name="eth0" type="ethernet" network_id="39"/>
+      </node>
+      <node id="40" name="VPC3-21" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1224" top="333">
+        <interface id="0" name="eth0" type="ethernet" network_id="40"/>
+      </node>
+      <node id="41" name="VPC3-22" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1359" top="330">
+        <interface id="0" name="eth0" type="ethernet" network_id="41"/>
+      </node>
+      <node id="42" name="VPC3-23" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1590" top="336">
+        <interface id="0" name="eth0" type="ethernet" network_id="42"/>
+      </node>
+      <node id="43" name="VPC3-24" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1737" top="336">
+        <interface id="0" name="eth0" type="ethernet" network_id="43"/>
+      </node>
+      <node id="44" name="Mikrotik4-1" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="3eac973f-f4c8-43ed-9731-8f1980dd471b" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="558" top="216">
+        <interface id="0" name="eth1" type="ethernet" network_id="44"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="45"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="46"/>
+        <interface id="3" name="eth4" type="ethernet" network_id="47"/>
+        <interface id="4" name="eth5" type="ethernet" network_id="48"/>
+      </node>
+      <node id="45" name="Mikrotik4-35" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="1c1f4d48-a58b-4b1c-9ee8-9296bb6a199a" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="669" top="129">
+        <interface id="0" name="eth1" type="ethernet" network_id="45"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="50"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="51"/>
+      </node>
+      <node id="46" name="Mikrotik4-36" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="40c43bc7-7e15-41b9-a5b1-bb01dc036afb" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="957" top="123">
+        <interface id="0" name="eth1" type="ethernet" network_id="46"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="52"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="53"/>
+      </node>
+      <node id="47" name="Mikrotik4-37" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="5dc6ce54-0f72-440e-8e81-60e2f6dd6870" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1269" top="138">
+        <interface id="0" name="eth1" type="ethernet" network_id="47"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="54"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="55"/>
+      </node>
+      <node id="48" name="Mikrotik4-38" type="qemu" template="mikrotik" image="mikrotik-7.21.5" console="telnet" cpu="1" cpulimit="0" ram="256" ethernet="24" uuid="7696f7af-d96c-4fda-b0f7-579814ad2816" qemu_options="-machine type=pc-1.0,accel=kvm -serial mon:stdio -nographic -no-user-config -nodefaults -display none -vga std -rtc base=utc" qemu_version="2.4.0" qemu_arch="x86_64" qemu_nic="e1000-82545em" delay="0" icon="Router-2D-Gen-White-S.svg" config="0" left="1662" top="153">
+        <interface id="0" name="eth1" type="ethernet" network_id="48"/>
+        <interface id="1" name="eth2" type="ethernet" network_id="56"/>
+        <interface id="2" name="eth3" type="ethernet" network_id="57"/>
+      </node>
+      <node id="49" name="VPC4-25" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="588" top="36">
+        <interface id="0" name="eth0" type="ethernet" network_id="50"/>
+      </node>
+      <node id="50" name="VPC4-26" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="771" top="33">
+        <interface id="0" name="eth0" type="ethernet" network_id="51"/>
+      </node>
+      <node id="51" name="VPC4-27" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="897" top="36">
+        <interface id="0" name="eth0" type="ethernet" network_id="52"/>
+      </node>
+      <node id="52" name="VPC4-28" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1050" top="30">
+        <interface id="0" name="eth0" type="ethernet" network_id="53"/>
+      </node>
+      <node id="53" name="VPC4-29" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1203" top="30">
+        <interface id="0" name="eth0" type="ethernet" network_id="54"/>
+      </node>
+      <node id="54" name="VPC4-30" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1365" top="30">
+        <interface id="0" name="eth0" type="ethernet" network_id="55"/>
+      </node>
+      <node id="55" name="VPC4-31" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1587" top="33">
+        <interface id="0" name="eth0" type="ethernet" network_id="56"/>
+      </node>
+      <node id="56" name="VPC4-32" type="vpcs" template="vpcs" image="" ethernet="1" delay="0" icon="PC-2D-Desktop-Generic-S.svg" config="0" left="1749" top="33">
+        <interface id="0" name="eth0" type="ethernet" network_id="57"/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="pnet0" name="Net" left="84" top="945" visibility="1" icon="01-Cloud-Default.svg"/>
+      <network id="4" type="bridge" name="Net-Mikrotik1-1iface_1" left="348" top="234" visibility="0" icon="lan.png"/>
+      <network id="5" type="bridge" name="Net-Mikrotik1-1iface_2" left="279" top="384" visibility="0" icon="lan.png"/>
+      <network id="6" type="bridge" name="Net-Mikrotik1-1iface_3" left="423" top="395" visibility="0" icon="lan.png"/>
+      <network id="7" type="bridge" name="Net-Mikrotik1-1iface_4" left="379" top="326" visibility="0" icon="lan.png"/>
+      <network id="2" type="bridge" name="Net-Mikrotik0iface_23" left="397" top="234" visibility="0" icon="lan.png"/>
+      <network id="8" type="bridge" name="Net-VPC11iface_0" left="780" top="368" visibility="0" icon="lan.png"/>
+      <network id="9" type="bridge" name="Net-VPCiface_0" left="444" top="229" visibility="0" icon="lan.png"/>
+      <network id="12" type="bridge" name="Net-VPCiface_0" left="333" top="194" visibility="0" icon="lan.png"/>
+      <network id="13" type="bridge" name="Net-VPCiface_0" left="273" top="715" visibility="0" icon="lan.png"/>
+      <network id="14" type="bridge" name="Net-VPCiface_0" left="1425" top="224" visibility="0" icon="lan.png"/>
+      <network id="15" type="bridge" name="Net-VPCiface_0" left="1560" top="180" visibility="0" icon="lan.png"/>
+      <network id="16" type="bridge" name="Net-VPCiface_0" left="539" top="345" visibility="0" icon="lan.png"/>
+      <network id="17" type="bridge" name="Net-VPCiface_0" left="330" top="715" visibility="0" icon="lan.png"/>
+      <network id="18" type="bridge" name="Net-Mikrotik0iface_7" left="510" top="1009" visibility="0" icon="lan.png"/>
+      <network id="19" type="bridge" name="Net-Mikrotik2-1iface_1" left="744" top="646" visibility="0" icon="lan.png"/>
+      <network id="20" type="bridge" name="Net-Mikrotik2-27iface_0" left="1179" top="553" visibility="0" icon="lan.png"/>
+      <network id="21" type="bridge" name="Net-Mikrotik2-28iface_0" left="1476" top="553" visibility="0" icon="lan.png"/>
+      <network id="22" type="bridge" name="Net-Mikrotik2-29iface_0" left="1812" top="556" visibility="0" icon="lan.png"/>
+      <network id="23" type="bridge" name="Net-Mikrotik2-26iface_1" left="888" top="553" visibility="0" icon="lan.png"/>
+      <network id="24" type="bridge" name="Net-Mikrotik2-26iface_2" left="888" top="553" visibility="0" icon="lan.png"/>
+      <network id="25" type="bridge" name="Net-Mikrotik2-27iface_1" left="1167" top="553" visibility="0" icon="lan.png"/>
+      <network id="26" type="bridge" name="Net-VPC2-12iface_0" left="1263" top="448" visibility="0" icon="lan.png"/>
+      <network id="27" type="bridge" name="Net-VPC2-13iface_0" left="1431" top="448" visibility="0" icon="lan.png"/>
+      <network id="28" type="bridge" name="Net-VPC2-14iface_0" left="1557" top="448" visibility="0" icon="lan.png"/>
+      <network id="29" type="bridge" name="Net-VPC2-15iface_0" left="1767" top="448" visibility="0" icon="lan.png"/>
+      <network id="30" type="bridge" name="Net-VPC2-16iface_0" left="1887" top="448" visibility="0" icon="lan.png"/>
+      <network id="31" type="bridge" name="Net-Mikrotik0iface_8" left="546" top="1237" visibility="0" icon="lan.png"/>
+      <network id="32" type="bridge" name="Net-Mikrotik3-1iface_1" left="557" top="559" visibility="0" icon="lan.png"/>
+      <network id="33" type="bridge" name="Net-Mikrotik3-1iface_2" left="431" top="559" visibility="0" icon="lan.png"/>
+      <network id="34" type="bridge" name="Net-Mikrotik3-1iface_3" left="490" top="559" visibility="0" icon="lan.png"/>
+      <network id="35" type="bridge" name="Net-Mikrotik3-1iface_4" left="348" top="559" visibility="0" icon="lan.png"/>
+      <network id="36" type="bridge" name="Net-Mikrotik3-30iface_1" left="375" top="457" visibility="0" icon="lan.png"/>
+      <network id="37" type="bridge" name="Net-Mikrotik3-30iface_2" left="367" top="457" visibility="0" icon="lan.png"/>
+      <network id="38" type="bridge" name="Net-Mikrotik3-31iface_1" left="412" top="454" visibility="0" icon="lan.png"/>
+      <network id="39" type="bridge" name="Net-Mikrotik3-31iface_2" left="345" top="460" visibility="0" icon="lan.png"/>
+      <network id="40" type="bridge" name="Net-Mikrotik3-32iface_1" left="329" top="454" visibility="0" icon="lan.png"/>
+      <network id="41" type="bridge" name="Net-Mikrotik3-32iface_2" left="389" top="454" visibility="0" icon="lan.png"/>
+      <network id="42" type="bridge" name="Net-Mikrotik3-34iface_1" left="244" top="463" visibility="0" icon="lan.png"/>
+      <network id="43" type="bridge" name="Net-Mikrotik3-34iface_2" left="458" top="463" visibility="0" icon="lan.png"/>
+      <network id="44" type="bridge" name="Net-Mikrotik0iface_9" left="342" top="1237" visibility="0" icon="lan.png"/>
+      <network id="45" type="bridge" name="Net-Mikrotik4-1iface_1" left="471" top="256" visibility="0" icon="lan.png"/>
+      <network id="46" type="bridge" name="Net-Mikrotik4-36iface_0" left="477" top="178" visibility="0" icon="lan.png"/>
+      <network id="47" type="bridge" name="Net-Mikrotik4-37iface_0" left="281" top="178" visibility="0" icon="lan.png"/>
+      <network id="48" type="bridge" name="Net-Mikrotik4-38iface_0" left="536" top="175" visibility="0" icon="lan.png"/>
+      <network id="10" type="bridge" name="Net-VPCiface_0" left="368" top="1225" visibility="0" icon="lan.png"/>
+      <network id="11" type="bridge" name="Net-VPCiface_0" left="500" top="1321" visibility="0" icon="lan.png"/>
+      <network id="49" type="bridge" name="Net-VPCiface_0" left="369" top="1378" visibility="0" icon="lan.png"/>
+      <network id="50" type="bridge" name="Net-Mikrotik4-35iface_1" left="326" top="169" visibility="0" icon="lan.png"/>
+      <network id="51" type="bridge" name="Net-Mikrotik4-35iface_2" left="318" top="169" visibility="0" icon="lan.png"/>
+      <network id="52" type="bridge" name="Net-Mikrotik4-36iface_1" left="348" top="163" visibility="0" icon="lan.png"/>
+      <network id="53" type="bridge" name="Net-Mikrotik4-36iface_2" left="489" top="163" visibility="0" icon="lan.png"/>
+      <network id="54" type="bridge" name="Net-Mikrotik4-37iface_1" left="394" top="178" visibility="0" icon="lan.png"/>
+      <network id="55" type="bridge" name="Net-Mikrotik4-37iface_2" left="273" top="178" visibility="0" icon="lan.png"/>
+      <network id="56" type="bridge" name="Net-Mikrotik4-38iface_1" left="294" top="193" visibility="0" icon="lan.png"/>
+      <network id="57" type="bridge" name="Net-Mikrotik4-38iface_2" left="363" top="193" visibility="0" icon="lan.png"/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="1" name="txt 1" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDEiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSBqdGstZHJhZ2dhYmxlIHVpLXNlbGVjdGVlIHVpLXJlc2l6YWJsZS1hdXRvaGlkZSIgZGF0YS1wYXRoPSIxIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDc0MXB4OyB0b3A6IDEwNzFweDsgY3Vyc29yOiBtb3ZlOyB6LWluZGV4OiAxMDAxOyB3aWR0aDogYXV0bzsgaGVpZ2h0OiA2NS4xMzI4cHg7Ij48cCBhbGlnbj0iY2VudGVyIiBzdHlsZT0idmVydGljYWwtYWxpZ246IHRvcDsgY29sb3I6IHJnYigwLCAwLCAwKTsgYmFja2dyb3VuZC1jb2xvcjogcmdiKDI1NSwgMjU1LCAyNTUpOyBmb250LXNpemU6IDMyLjU2NjRweDsgZm9udC13ZWlnaHQ6IG5vcm1hbDsiIGNvbnRlbnRlZGl0YWJsZT0iZmFsc2UiIGNsYXNzPSIiPlZsYW4xMCAgICAgICAgPC9wPjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="2" name="txt 2" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDIiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSIyIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDEwOThweDsgdG9wOiAxMDU2cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsgd2lkdGg6IDExMy4zNjdweDsgaGVpZ2h0OiA2MC4yMTA5cHg7Ij48cCBhbGlnbj0iY2VudGVyIiBzdHlsZT0idmVydGljYWwtYWxpZ246IHRvcDsgY29sb3I6IHJnYigwLCAwLCAwKTsgYmFja2dyb3VuZC1jb2xvcjogcmdiKDI1NSwgMjU1LCAyNTUpOyBmb250LXNpemU6IDMwLjEwNTVweDsgZm9udC13ZWlnaHQ6IG5vcm1hbDsiPnZsYW4yMCAgICAgICAgPC9wPjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLWUiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXMiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXNlIHVpLWljb24gdWktaWNvbi1ncmlwc21hbGwtZGlhZ29uYWwtc2UiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="3" name="txt 3" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDMiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSIzIiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDE0MTZweDsgdG9wOiAxMDQ0cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsgaGVpZ2h0OiA2OC4xMDk0cHg7IHdpZHRoOiAxMjQuMzU5cHg7Ij48cCBhbGlnbj0iY2VudGVyIiBzdHlsZT0idmVydGljYWwtYWxpZ246IHRvcDsgY29sb3I6IHJnYigwLCAwLCAwKTsgYmFja2dyb3VuZC1jb2xvcjogcmdiKDI1NSwgMjU1LCAyNTUpOyBmb250LXNpemU6IDM0LjA1NDdweDsgZm9udC13ZWlnaHQ6IG5vcm1hbDsiPlZsYW4zMCAgICAgICAgPC9wPjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLWUiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXMiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXNlIHVpLWljb24gdWktaWNvbi1ncmlwc21hbGwtZGlhZ29uYWwtc2UiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="4" name="txt 4" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDQiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI0IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDE3NThweDsgdG9wOiAxMDM4cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsgd2lkdGg6IDE1NS42NzJweDsgaGVpZ2h0OiA3NS4yMTA5cHg7Ij48cCBhbGlnbj0iY2VudGVyIiBzdHlsZT0idmVydGljYWwtYWxpZ246IHRvcDsgY29sb3I6IHJnYigwLCAwLCAwKTsgYmFja2dyb3VuZC1jb2xvcjogcmdiKDI1NSwgMjU1LCAyNTUpOyBmb250LXNpemU6IDM3LjYwNTRweDsgZm9udC13ZWlnaHQ6IG5vcm1hbDsiPnZsYW4gNDAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="5" name="txt 5" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDUiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI1IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDc4M3B4OyB0b3A6IDcyMHB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMTUuMzgzcHg7IGhlaWdodDogNjguMTMyOHB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNC4wNjY0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMTAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="6" name="txt 6" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDYiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI2IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDEwOTJweDsgdG9wOiA3MTRweDsgY3Vyc29yOiBtb3ZlOyB6LWluZGV4OiAxMDAxOyB3aWR0aDogMTA5LjM4M3B4OyBoZWlnaHQ6IDY1LjEzMjhweDsiPjxwIGFsaWduPSJjZW50ZXIiIHN0eWxlPSJ2ZXJ0aWNhbC1hbGlnbjogdG9wOyBjb2xvcjogcmdiKDAsIDAsIDApOyBiYWNrZ3JvdW5kLWNvbG9yOiByZ2IoMjU1LCAyNTUsIDI1NSk7IGZvbnQtc2l6ZTogMzIuNTY2NHB4OyBmb250LXdlaWdodDogbm9ybWFsOyI+VmxhbjIwICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="7" name="txt 7" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDciIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI3IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDE0MTZweDsgdG9wOiA3MTdweDsgY3Vyc29yOiBtb3ZlOyB6LWluZGV4OiAxMDAxOyB3aWR0aDogMTMwLjM4M3B4OyBoZWlnaHQ6IDY4LjEzMjhweDsiPjxwIGFsaWduPSJjZW50ZXIiIHN0eWxlPSJ2ZXJ0aWNhbC1hbGlnbjogdG9wOyBjb2xvcjogcmdiKDAsIDAsIDApOyBiYWNrZ3JvdW5kLWNvbG9yOiByZ2IoMjU1LCAyNTUsIDI1NSk7IGZvbnQtc2l6ZTogMzQuMDY2NHB4OyBmb250LXdlaWdodDogbm9ybWFsOyI+VmxhbjMwICAgICAgICA8L3A+PGRpdiBjbGFzcz0idWktcmVzaXphYmxlLWhhbmRsZSB1aS1yZXNpemFibGUtZSIgc3R5bGU9InotaW5kZXg6IDkwOyI+PC9kaXY+PGRpdiBjbGFzcz0idWktcmVzaXphYmxlLWhhbmRsZSB1aS1yZXNpemFibGUtcyIgc3R5bGU9InotaW5kZXg6IDkwOyI+PC9kaXY+PGRpdiBjbGFzcz0idWktcmVzaXphYmxlLWhhbmRsZSB1aS1yZXNpemFibGUtc2UgdWktaWNvbiB1aS1pY29uLWdyaXBzbWFsbC1kaWFnb25hbC1zZSIgc3R5bGU9InotaW5kZXg6IDkwOyI+PC9kaXY+PC9kaXY+</data>
+      </textobject>
+      <textobject id="8" name="txt 8" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDgiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI4IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDE3MzdweDsgdG9wOiA3MjBweDsgY3Vyc29yOiBtb3ZlOyB6LWluZGV4OiAxMDAxOyB3aWR0aDogMTM2LjM4M3B4OyBoZWlnaHQ6IDcxLjEzMjhweDsiPjxwIGFsaWduPSJjZW50ZXIiIHN0eWxlPSJ2ZXJ0aWNhbC1hbGlnbjogdG9wOyBjb2xvcjogcmdiKDAsIDAsIDApOyBiYWNrZ3JvdW5kLWNvbG9yOiByZ2IoMjU1LCAyNTUsIDI1NSk7IGZvbnQtc2l6ZTogMzUuNTY2NHB4OyBmb250LXdlaWdodDogbm9ybWFsOyI+VmxhbjQwPC9wPjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLWUiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXMiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXNlIHVpLWljb24gdWktaWNvbi1ncmlwc21hbGwtZGlhZ29uYWwtc2UiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="9" name="txt 9" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDkiIGNsYXNzPSJjdXN0b21TaGFwZSBjdXN0b21UZXh0IGNvbnRleHQtbWVudSB1aS1yZXNpemFibGUganRrLWRyYWdnYWJsZSBkcmFnc3RvcHBlZCIgZGF0YS1wYXRoPSI5IiBzdHlsZT0iZGlzcGxheTogaW5saW5lOyBwb3NpdGlvbjogYWJzb2x1dGU7IGxlZnQ6IDc2OHB4OyB0b3A6IDQwNXB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMjcuMzU5cHg7IGhlaWdodDogNjYuMjEwOXB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzMy4xMDU0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMTAgICAgICAgICAgICAgICAgPC9wPjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLWUiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXMiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXNlIHVpLWljb24gdWktaWNvbi1ncmlwc21hbGwtZGlhZ29uYWwtc2UiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="10" name="txt 10" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDEwIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTAiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTA5NXB4OyB0b3A6IDQwNXB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMjcuMzgzcHg7IGhlaWdodDogNzEuMTMyOHB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNS41NjY0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMTAgICAgICAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="11" name="txt 11" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDExIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTEiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTM5OHB4OyB0b3A6IDM5OXB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMzAuMzgzcHg7IGhlaWdodDogODAuMTMyOHB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiA0MC4wNjY0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMjAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="12" name="txt 12" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDEyIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTIiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTc1NXB4OyB0b3A6IDQwNXB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMjQuMzU5cHg7IGhlaWdodDogNzUuMjEwOXB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNy42MDU0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMjAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="13" name="txt 13" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDEzIiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTMiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogNzg2cHg7IHRvcDogMTE3cHg7IGN1cnNvcjogbW92ZTsgei1pbmRleDogMTAwMTsgd2lkdGg6IDExOC4zNTlweDsgaGVpZ2h0OiA2Ni4xODc1cHg7Ij48cCBhbGlnbj0iY2VudGVyIiBzdHlsZT0idmVydGljYWwtYWxpZ246IHRvcDsgY29sb3I6IHJnYigwLCAwLCAwKTsgYmFja2dyb3VuZC1jb2xvcjogcmdiKDI1NSwgMjU1LCAyNTUpOyBmb250LXNpemU6IDMzLjA5MzhweDsgZm9udC13ZWlnaHQ6IG5vcm1hbDsiPlZsYW4zMCAgICAgICAgPC9wPjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLWUiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXMiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjxkaXYgY2xhc3M9InVpLXJlc2l6YWJsZS1oYW5kbGUgdWktcmVzaXphYmxlLXNlIHVpLWljb24gdWktaWNvbi1ncmlwc21hbGwtZGlhZ29uYWwtc2UiIHN0eWxlPSJ6LWluZGV4OiA5MDsiPjwvZGl2PjwvZGl2Pg==</data>
+      </textobject>
+      <textobject id="14" name="txt 14" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDE0IiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTQiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTA1MHB4OyB0b3A6IDExN3B4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxNTEuMzU5cHg7IGhlaWdodDogNjkuMjEwOXB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNC42MDU0cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuMzAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="15" name="txt 15" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDE1IiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUganRrLWRyYWdnYWJsZSB1aS1yZXNpemFibGUgdWktc2VsZWN0ZWUgZHJhZ3N0b3BwZWQiIGRhdGEtcGF0aD0iMTUiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTQyMnB4OyB0b3A6IDEwNXB4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMjNweDsgaGVpZ2h0OiA3MnB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNC41OTM4cHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuNDAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+      <textobject id="16" name="txt 16" type="text">
+        <data>PGRpdiBpZD0iY3VzdG9tVGV4dDE2IiBjbGFzcz0iY3VzdG9tU2hhcGUgY3VzdG9tVGV4dCBjb250ZXh0LW1lbnUgdWktcmVzaXphYmxlIGp0ay1kcmFnZ2FibGUgZHJhZ3N0b3BwZWQgdWktc2VsZWN0ZWUiIGRhdGEtcGF0aD0iMTYiIHN0eWxlPSJkaXNwbGF5OiBpbmxpbmU7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgbGVmdDogMTc3NnB4OyB0b3A6IDExN3B4OyBjdXJzb3I6IG1vdmU7IHotaW5kZXg6IDEwMDE7IHdpZHRoOiAxMzIuOTg0cHg7IGhlaWdodDogNzMuOTkyMnB4OyI+PHAgYWxpZ249ImNlbnRlciIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiB0b3A7IGNvbG9yOiByZ2IoMCwgMCwgMCk7IGJhY2tncm91bmQtY29sb3I6IHJnYigyNTUsIDI1NSwgMjU1KTsgZm9udC1zaXplOiAzNi45OTYxcHg7IGZvbnQtd2VpZ2h0OiBub3JtYWw7Ij5WbGFuNDAgICAgICAgIDwvcD48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1lIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48ZGl2IGNsYXNzPSJ1aS1yZXNpemFibGUtaGFuZGxlIHVpLXJlc2l6YWJsZS1zZSB1aS1pY29uIHVpLWljb24tZ3JpcHNtYWxsLWRpYWdvbmFsLXNlIiBzdHlsZT0iei1pbmRleDogOTA7Ij48L2Rpdj48L2Rpdj4=</data>
+      </textobject>
+    </textobjects>
+  </objects>
+</lab>
